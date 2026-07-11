@@ -251,7 +251,7 @@ public class ConfigMixins extends ConfigBase {
             "enableModernSwimming",
             catBackport,
             true,
-            "Backports modern sprint-swimming, swimming poses, and directional water movement.\nModified Classes: net.minecraft.entity.Entity net.minecraft.entity.EntityLivingBase net.minecraft.entity.player.EntityPlayer net.minecraft.client.entity.EntityPlayerSP net.minecraft.client.model.ModelBiped net.minecraft.client.renderer.EntityRenderer net.minecraft.client.renderer.entity.RenderPlayer");
+            "Backports modern sprint-swimming, swimming poses, and directional water movement.");
         enableCrawling = getBoolean(
             "enableCrawling",
             catBackport,
