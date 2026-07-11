@@ -260,7 +260,7 @@ public class ConfigMixins extends ConfigBase {
         enableModernSneaking = getBoolean(
             "enableModernSneaking",
             catBackport,
-            true,
+            false,
             "Uses the modern crouching height and lower camera position while sneaking. Disable this to retain vanilla 1.7.10 sneaking while keeping modern swimming and crawling.");
         betterPistons = getBoolean(
             "betterPistons",
