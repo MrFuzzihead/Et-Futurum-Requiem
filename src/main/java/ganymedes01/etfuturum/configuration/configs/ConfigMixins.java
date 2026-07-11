@@ -27,6 +27,8 @@ public class ConfigMixins extends ConfigBase {
     public static boolean avoidDroppingItemsWhenClosing;
     public static boolean enableSpectatorMode;
     public static boolean enableElytra;
+    public static boolean enableModernSwimming;
+    public static boolean enableCrawling;
     public static boolean enableNewElytraTakeoffLogic;
     public static boolean enableDoWeatherCycle;
     public static boolean enableRandomTickSpeed;
@@ -244,6 +246,16 @@ public class ConfigMixins extends ConfigBase {
                 + "\nModified Classes: net.minecraft.entity.player.EntityPlayer net.minecraft.entity.EntityTrackerEntry net.minecraft.network.NetHandlerPlayServer"
                 + "\nModified Client Classes: net.minecraft.client.entity.EntityPlayerSP net.minecraft.client.model.ModelBiped net.minecraft.client.renderer.EntityRenderer net.minecraft.client.renderer.entity.RenderPlayer"
                 + "\nModified Mod Classes: thaumcraft.common.lib.events.EventHandlerEntity");
+        enableModernSwimming = getBoolean(
+            "enableModernSwimming",
+            catBackport,
+            true,
+            "Backports modern sprint-swimming, swimming poses, and directional water movement.\nModified Classes: net.minecraft.entity.Entity net.minecraft.entity.EntityLivingBase net.minecraft.entity.player.EntityPlayer net.minecraft.client.entity.EntityPlayerSP net.minecraft.client.model.ModelBiped net.minecraft.client.renderer.EntityRenderer net.minecraft.client.renderer.entity.RenderPlayer");
+        enableCrawling = getBoolean(
+            "enableCrawling",
+            catBackport,
+            true,
+            "Allows players who cannot fit in a standing or crouching pose to crawl through one-block-high spaces. Requires enableModernSwimming as the logic and animation is pretty much shared.");
         betterPistons = getBoolean(
             "betterPistons",
             catBackport,
