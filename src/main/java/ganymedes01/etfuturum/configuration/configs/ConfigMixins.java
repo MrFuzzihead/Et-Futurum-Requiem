@@ -28,6 +28,7 @@ public class ConfigMixins extends ConfigBase {
     public static boolean enableSpectatorMode;
     public static boolean enableElytra;
     public static boolean enableModernSwimming;
+    public static boolean enableModernSneaking;
     public static boolean enableCrawling;
     public static boolean enableNewElytraTakeoffLogic;
     public static boolean enableDoWeatherCycle;
@@ -256,6 +257,11 @@ public class ConfigMixins extends ConfigBase {
             catBackport,
             true,
             "Allows players who cannot fit in a standing or crouching pose to crawl through one-block-high spaces. Requires enableModernSwimming as the logic and animation is pretty much shared.");
+        enableModernSneaking = getBoolean(
+            "enableModernSneaking",
+            catBackport,
+            true,
+            "Uses the modern crouching height and lower camera position while sneaking. Disable this to retain vanilla 1.7.10 sneaking while keeping modern swimming and crawling.");
         betterPistons = getBoolean(
             "betterPistons",
             catBackport,
