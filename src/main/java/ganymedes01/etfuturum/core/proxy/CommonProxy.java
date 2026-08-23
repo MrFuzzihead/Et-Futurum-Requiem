@@ -469,5 +469,9 @@ public class CommonProxy implements IGuiHandler {
         };
     }
 
+    public boolean isClientOtherPlayer(EntityPlayer player) {
+        return false;
+    }
+
     public void registerRenderers() {}
 }

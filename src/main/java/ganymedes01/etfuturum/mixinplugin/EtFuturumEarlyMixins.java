@@ -341,8 +341,6 @@ public class EtFuturumEarlyMixins implements IFMLLoadingPlugin, IEarlyMixinLoade
         if (enablePoseSystem) {
             mixins.add("pose.MixinEntity");
             mixins.add("pose.MixinEntityPlayer");
-            mixins.add("pose.MixinItemBoat");
-            mixins.add("pose.MixinBlockPistonBase");
             if (side == MixinEnvironment.Side.CLIENT) {
                 mixins.add("pose.client.C04PacketPlayerPositionMixin");
                 mixins.add("pose.client.C06PacketPlayerPosLookMixin");
