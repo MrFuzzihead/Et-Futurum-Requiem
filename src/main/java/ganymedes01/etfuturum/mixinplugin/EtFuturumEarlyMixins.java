@@ -346,6 +346,7 @@ public class EtFuturumEarlyMixins implements IFMLLoadingPlugin, IEarlyMixinLoade
                 mixins.add("pose.client.C06PacketPlayerPosLookMixin");
                 mixins.add("pose.client.MixinEntityClientPlayerMP");
                 mixins.add("pose.client.MixinEntityRenderer");
+                mixins.add("pose.client.MixinEntityPlayerSP");
                 mixins.add("pose.client.NetHandlerPlayClientMixin");
             }
         }
