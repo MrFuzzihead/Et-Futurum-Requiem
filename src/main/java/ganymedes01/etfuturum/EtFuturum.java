@@ -1201,6 +1201,7 @@ public class EtFuturum {
         config.addSoundEvent(ver, "block.cherry_wood_pressure_plate.click_on", "block");
         config.addSoundEvent(ver, "block.metal_pressure_plate.click_off", "block");
         config.addSoundEvent(ver, "block.metal_pressure_plate.click_on", "block");
+        config.addSoundEvent(ver, "block.grindstone.use", "block");
 
         // Automatically register block sounds for AssetDirector, but only if they contain the MC version (which means
         // it needs to be registered here)
