@@ -1,11 +1,13 @@
 package ganymedes01.etfuturum.mixins.early.pose.client;
 
-import ganymedes01.etfuturum.pose.IPoseablePlayer;
 import net.minecraft.client.Minecraft;
 import net.minecraft.network.play.client.C03PacketPlayer;
+
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.ModifyVariable;
+
+import ganymedes01.etfuturum.pose.IPoseablePlayer;
 
 @Mixin(C03PacketPlayer.C06PacketPlayerPosLook.class)
 public class C06PacketPlayerPosLookMixin {

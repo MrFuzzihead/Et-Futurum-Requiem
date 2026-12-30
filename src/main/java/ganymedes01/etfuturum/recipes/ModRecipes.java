@@ -3178,7 +3178,16 @@ public class ModRecipes {
 
         addShapedRecipe(ModBlocks.STONECUTTER.newItemStack(), " I ", "SSS", 'S', "stone", 'I', "ingotIron");
 
-        addShapedRecipe(ModBlocks.GRINDSTONE.newItemStack(), "I-I", "# #", 'I', "stickWood", '-', new ItemStack(Blocks.stone_slab, 1, 0), '#', "plankWood");
+        addShapedRecipe(
+            ModBlocks.GRINDSTONE.newItemStack(),
+            "I-I",
+            "# #",
+            'I',
+            "stickWood",
+            '-',
+            new ItemStack(Blocks.stone_slab, 1, 0),
+            '#',
+            "plankWood");
 
         if (!ModsList.GTNH.isLoaded()) {
             addShapedRecipe(ModBlocks.COMPOSTER.newItemStack(), "S S", "S S", "SSS", 'S', "slabWood");

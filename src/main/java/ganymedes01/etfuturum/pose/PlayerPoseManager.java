@@ -1,15 +1,16 @@
 package ganymedes01.etfuturum.pose;
 
-import ganymedes01.etfuturum.EtFuturum;
-import net.minecraft.client.entity.EntityOtherPlayerMP;
-import net.minecraft.entity.player.EntityPlayer;
+import static ganymedes01.etfuturum.pose.IPlayerPose.isPoseClear;
 
 import java.util.ArrayList;
 import java.util.List;
 
-import static ganymedes01.etfuturum.pose.IPlayerPose.isPoseClear;
+import net.minecraft.entity.player.EntityPlayer;
+
+import ganymedes01.etfuturum.EtFuturum;
 
 public class PlayerPoseManager {
+
     static private final List<IPlayerPose> poses = new ArrayList<>();
 
     static public void register(IPlayerPose pose) {
@@ -26,7 +27,8 @@ public class PlayerPoseManager {
             }
         }
         if (deserdPose == null) deserdPose = PlayerPose.STANDING;
-        if (player.noClip && !EtFuturum.proxy.isClientOtherPlayer(player) || player.isRiding() || isPoseClear(player, deserdPose)) {
+        if (player.noClip && !EtFuturum.proxy.isClientOtherPlayer(player) || player.isRiding()
+            || isPoseClear(player, deserdPose)) {
             return deserdPose;
         }
         for (int i = poses.size() - 1; i >= 0; i--) {
@@ -42,8 +44,7 @@ public class PlayerPoseManager {
         return PlayerPose.STANDING;
     }
 
-    static public boolean isEnabled()
-    {
+    static public boolean isEnabled() {
         return !poses.isEmpty();
     }
 }

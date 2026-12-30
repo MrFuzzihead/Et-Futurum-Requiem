@@ -1,23 +1,27 @@
 package ganymedes01.etfuturum.mixins.early.pose;
 
-import com.llamalad7.mixinextras.injector.ModifyReturnValue;
-import ganymedes01.etfuturum.pose.IPlayerPose;
-import ganymedes01.etfuturum.pose.IPoseablePlayer;
-import ganymedes01.etfuturum.pose.PlayerPose;
-import ganymedes01.etfuturum.pose.PlayerPoseManager;
-import ganymedes01.etfuturum.pose.PlayerScaleEvent;
 import net.minecraft.entity.EntityLivingBase;
 import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.world.World;
 import net.minecraftforge.common.MinecraftForge;
+
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
+import com.llamalad7.mixinextras.injector.ModifyReturnValue;
+
+import ganymedes01.etfuturum.pose.IPlayerPose;
+import ganymedes01.etfuturum.pose.IPoseablePlayer;
+import ganymedes01.etfuturum.pose.PlayerPose;
+import ganymedes01.etfuturum.pose.PlayerPoseManager;
+import ganymedes01.etfuturum.pose.PlayerScaleEvent;
+
 @Mixin(EntityPlayer.class)
 public abstract class MixinEntityPlayer extends EntityLivingBase implements IPoseablePlayer {
+
     @Unique
     private IPlayerPose etfu$pose = PlayerPose.STANDING;
 

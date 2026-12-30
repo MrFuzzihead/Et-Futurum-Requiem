@@ -1,16 +1,19 @@
 package ganymedes01.etfuturum.mixins.early.pose.client;
 
-import ganymedes01.etfuturum.pose.IPoseablePlayer;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.renderer.EntityRenderer;
 import net.minecraft.entity.player.EntityPlayer;
+
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.ModifyVariable;
 
+import ganymedes01.etfuturum.pose.IPoseablePlayer;
+
 @Mixin(EntityRenderer.class)
 public class MixinEntityRenderer {
+
     @Shadow
     private Minecraft mc;
 

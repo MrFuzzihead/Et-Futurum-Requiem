@@ -27,8 +27,6 @@ import ganymedes01.etfuturum.configuration.configs.ConfigTweaks;
 import ganymedes01.etfuturum.configuration.configs.ConfigWorld;
 import ganymedes01.etfuturum.core.utils.Logger;
 import ganymedes01.etfuturum.lib.Reference;
-import ganymedes01.etfuturum.pose.PlayerPose;
-import ganymedes01.etfuturum.pose.PlayerPoseManager;
 import ganymedes01.etfuturum.swimming.SwimmingHooks;
 
 @IFMLLoadingPlugin.Name("EtFuturumEarlyMixins")
@@ -336,7 +334,8 @@ public class EtFuturumEarlyMixins implements IFMLLoadingPlugin, IEarlyMixinLoade
             }
             enablePoseSystem = true;
         } else if (ConfigMixins.enableModernSwimming) {
-            Logger.warn("Modern swimming mixins are disabled because swimmingDataWatcherFlag is reserved or conflicts with elytraDataWatcherFlag.");
+            Logger.warn(
+                "Modern swimming mixins are disabled because swimmingDataWatcherFlag is reserved or conflicts with elytraDataWatcherFlag.");
         }
 
         if (enablePoseSystem) {

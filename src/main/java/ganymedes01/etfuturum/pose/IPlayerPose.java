@@ -4,6 +4,7 @@ import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.util.AxisAlignedBB;
 
 public interface IPlayerPose {
+
     default float getWidth() {
         return 0.6f;
     }
@@ -37,13 +38,16 @@ public interface IPlayerPose {
     static boolean isPoseClear(EntityPlayer player, IPlayerPose pose) {
         float scale = ((IPoseablePlayer) player).etfu$getScale();
         float halfWidth = pose.getWidth() / 2.0F * scale;
-        AxisAlignedBB poseBox = AxisAlignedBB.getBoundingBox(
+        AxisAlignedBB poseBox = AxisAlignedBB
+            .getBoundingBox(
                 player.posX - halfWidth,
                 player.boundingBox.minY,
                 player.posZ - halfWidth,
                 player.posX + halfWidth,
                 player.boundingBox.minY + pose.getHeight() * scale,
-                player.posZ + halfWidth).contract(1.0E-7D, 1.0E-7D, 1.0E-7D);
-        return player.worldObj.getCollidingBoundingBoxes(player, poseBox).isEmpty();
+                player.posZ + halfWidth)
+            .contract(1.0E-7D, 1.0E-7D, 1.0E-7D);
+        return player.worldObj.getCollidingBoundingBoxes(player, poseBox)
+            .isEmpty();
     }
 }
